@@ -1,0 +1,1 @@
+Do not attempt installation, even if you can sort out how, and have backed up your data. Thankfully given the nature of bootable containers you can probably roll back if things blow up (it's what I do on the test laptops). Follow along as we work toward our first release, when there will be real instructions here :).
