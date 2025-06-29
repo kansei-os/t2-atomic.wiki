@@ -1,0 +1,2 @@
+# T2-Atomic (bootc)
+Welcome to the T2-Atomic wiki! We're just getting set up, but soon here you'll find guides for setting up T2-Atomic, adjusting it to your liking, living with it day to day, and troubleshooting when issues may arise. Much more content to come ahead of our first release.
