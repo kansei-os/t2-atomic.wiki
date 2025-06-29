@@ -5,3 +5,4 @@ The base set of changes we make to all images will be documented here. It includ
 * radeon-profile - switching power profile for dGPU models
 * disabling T2 internal ethernet
 * disabling suspend-to-RAM
+* hardware support software for internal devices plus Apple ecosystem (superdrive, magic trackpad, magic mouse)
