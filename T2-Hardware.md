@@ -1,0 +1,15 @@
+# Is my Mac a T2?
+Per Wikipedia, the following macs included the T2 chip. Not all of these models undergo active testing or are even known to have worked with T2-Atomic. See [T2-Atomic Test Fleet] for more details on our testing.
+* [iMac Pro](https://en.wikipedia.org/wiki/IMac_Pro)
+* [MacBook Pro (13-inch, 2018, Four Thunderbolt 3 ports)](https://en.wikipedia.org/wiki/MacBook_Pro#Fourth_generation_(Touch_Bar))
+* [MacBook Pro (15-inch, 2018)](https://en.wikipedia.org/wiki/MacBook_Pro#Fourth_generation_(Touch_Bar))
+* [Mac mini (2018)](https://en.wikipedia.org/wiki/Mac_mini#Fourth_generation_(Space_Gray_Unibody))
+* [MacBook Air (2018)](https://en.wikipedia.org/wiki/MacBook_Air#Third_generation_(Retina))
+* [MacBook Pro (13-inch, 2019)](https://en.wikipedia.org/wiki/MacBook_Pro#Fourth_generation_(Touch_Bar))
+* [MacBook Pro (15-inch, 2019)](https://en.wikipedia.org/wiki/MacBook_Pro#Fourth_generation_(Touch_Bar))
+* [MacBook Air (2019)](https://en.wikipedia.org/wiki/MacBook_Air#Third_generation_(Retina))
+* [MacBook Pro (16-inch, 2019)](https://en.wikipedia.org/wiki/MacBook_Pro#Fourth_generation_(Touch_Bar))
+* [Mac Pro (2019)](https://en.wikipedia.org/wiki/Mac_Pro#3rd_generation_(lattice_tower_or_rack))
+* [MacBook Pro (13-inch, Early 2020)](https://en.wikipedia.org/wiki/MacBook_Pro#Fourth_generation_(Touch_Bar))
+* [MacBook Air (Early 2020)](https://en.wikipedia.org/wiki/MacBook_Air#Third_generation_(Retina))[[37]](https://en.wikipedia.org/wiki/Apple_T2#cite_note-37)
+* [iMac (27-inch, 2020)](https://en.wikipedia.org/wiki/IMac_(Intel-based)#5th_generation:_Retina_iMac)
